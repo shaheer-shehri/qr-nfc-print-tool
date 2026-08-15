@@ -1,0 +1,13 @@
+id;reference_code;sequence_number;integration_account_name;order_number;shipping_method_name;carrier_account_name;item_quantity;item_sku;item_note;tracking_numbers
+11111111-1111-4111-8111-111111111111;A1B;2026-01-05/1;EXAMPLEACCOUNT01;100-0000001-0000001;"Kleinpaket DE (Example Shop)";"DHL Example";1;NFC_D02_WHT-A5;"Sprache auswaehlen und Unternehmensdaten eingeben:
+Bitte waehlen Sie eine Sprache: Deutsch
+Firmenname: Example Friseur GmbH
+Google Bewertungslink: https://g.page/r/EXAMPLE-PLACE-ID/review";00340000000000000001
+22222222-2222-4222-8222-222222222222;C3D;2026-01-05/2;EXAMPLEACCOUNT01;100-0000002-0000002;"Kleinpaket DE (Example Shop)";"DHL Example";2;NFC_D05_BLK-A6;"Sprache auswaehlen und Unternehmensdaten eingeben:
+Bitte waehlen Sie eine Sprache: English
+Company name: Example Barbers Ltd
+Google review link: https://g.page/r/EXAMPLE-PLACE-ID-2/review";00340000000000000002
+33333333-3333-4333-8333-333333333333;E5F;2026-01-06/1;EXAMPLEACCOUNT01;100-0000003-0000003;"Warenpost International";"DHL Example";1;QR_D11_OAK-A5;"Sprache auswaehlen und Unternehmensdaten eingeben:
+Bitte waehlen Sie eine Sprache: Deutsch
+Firmenname: Example Cafe Mitte
+Google Bewertungslink: https://g.page/r/EXAMPLE-PLACE-ID-3/review";00340000000000000003
